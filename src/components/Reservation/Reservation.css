@@ -1,0 +1,542 @@
+.table-booking-section {
+	width: 100%;
+	height: 520px;
+	background-image: url("/assets/table.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	display: flex;
+	align-items: center;
+	position: relative;
+	min-height: 100vh;
+}
+
+.booking-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.35);
+	z-index: 1;
+}
+
+.booking-content {
+	position: relative;
+	z-index: 2;
+	padding-left: 130px;
+	max-width: 650px;
+}
+
+.booking-title {
+	font-family: "Arial", sans-serif;
+	font-size: 60px;
+	font-weight: 300;
+	letter-spacing: 2px;
+	color: #ffffff;
+	margin: 0 0 28px 0;
+	line-height: 1.2;
+	text-transform: uppercase;
+}
+
+.booking-description {
+	font-family: "Arial", sans-serif;
+	font-size: 17px;
+	font-weight: 300;
+	line-height: 1.6;
+	color: #ffffff;
+	margin: 0 0 40px 0;
+	letter-spacing: 0.5px;
+}
+
+.reserve-table-btn {
+	background: #ff1493;
+	color: #ffffff;
+	border: none;
+	padding: 18px 36px;
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: 2px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	border-radius: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 14px;
+	font-family: "Arial", sans-serif;
+	text-transform: uppercase;
+}
+
+.reserve-table-btn:hover {
+	background: #054d2c;
+	transform: translateY(-3px);
+	box-shadow: 0 10px 25px rgba(255, 20, 147, 0.35);
+}
+
+.reserve-arrow {
+	font-size: 24px;
+	font-weight: 300;
+	transition: transform 0.3s ease;
+}
+
+.reserve-table-btn:hover .reserve-arrow {
+	transform: translateX(6px);
+}
+
+.video-play-button {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 70px;
+	height: 70px;
+	cursor: pointer;
+	transition: transform 0.3s ease;
+	z-index: 3;
+}
+
+.video-play-button:hover {
+	transform: translate(-50%, -50%) scale(1.15);
+}
+
+/* Popular Dishes Section */
+.dishes-showcase {
+	background: #fffcec;
+	padding: 70px 0 50px 0;
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+}
+
+.decorative-sticker {
+	position: absolute;
+	top: 210px;
+	left: 170px;
+	width: 90px;
+	height: 100px;
+	z-index: 1;
+}
+
+.dishes-header {
+	text-align: center;
+	margin-bottom: 32px;
+	margin-top: 0;
+}
+
+.dishes-header h2 {
+	color: #ff1890;
+	font-family: "Montserrat", sans-serif;
+	font-size: 38px;
+	margin-bottom: 15px;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+.dishes-header p {
+	color: #62455b;
+	font-size: 17px;
+	margin-top: 0;
+	margin-bottom: 18px;
+	font-family: "Montserrat", sans-serif;
+}
+
+.dishes-display {
+	display: flex;
+	justify-content: center;
+	gap: 45px;
+	margin: 45px 0 22px 0;
+	z-index: 2;
+}
+
+.dish-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.dish-photo {
+	width: 260px;
+	height: 260px;
+	margin-bottom: 20px;
+}
+
+.dish-name {
+	color: #7b325b;
+	font-family: "Montserrat", sans-serif;
+	letter-spacing: 1px;
+	font-size: 22px;
+	font-weight: 600;
+	text-align: center;
+	margin-top: 10px;
+}
+
+.dishes-menu-action {
+	width: 100%;
+	text-align: center;
+	margin: 40px 0 0 0;
+}
+
+.dishes-menu-link {
+	background: #ff1890;
+	color: #fffcec;
+	font-size: 22px;
+	padding: 12px 24px;
+	border-radius: 4px;
+	font-weight: 400;
+	text-decoration: none;
+	display: inline-block;
+	letter-spacing: 2px;
+	margin: auto;
+	transition: background 0.2s;
+}
+
+.dishes-menu-link:hover {
+	background: #cc1674;
+}
+
+.menu-arrow {
+	margin-left: 10px;
+	font-size: 24px;
+	font-weight: bold;
+}
+
+/* Customer Reviews Section */
+.reviews-section {
+	background: #fffcec;
+	min-height: 60vh;
+	width: 100%;
+	position: relative;
+	overflow: hidden;
+	padding: 50px 0;
+}
+
+.reviews-decoration {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2;
+	opacity: 0.8;
+}
+
+.reviews-header {
+	text-align: center;
+	margin-bottom: 35px;
+}
+
+.reviews-header h2 {
+	color: #ff1890;
+	font-family: "Montserrat", sans-serif;
+	font-size: 52px;
+	margin: 0 0 8px 0;
+	letter-spacing: 1.5px;
+	font-weight: bold;
+}
+
+.reviews-header h3 {
+	color: #ff1890;
+	font-family: "Montserrat", sans-serif;
+	font-size: 42px;
+	margin: 0;
+	letter-spacing: 2px;
+	font-weight: 500;
+}
+
+.reviews-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-auto-rows: 1fr;
+	gap: 36px 28px;
+	justify-items: center;
+	max-width: 1300px;
+	margin: 0 auto;
+	z-index: 1;
+	padding: 0 2rem;
+}
+
+.review-card {
+	background: none;
+	border-radius: 20px;
+	box-shadow: none;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	width: 100%;
+	height: auto;
+	max-width: 385px;
+}
+
+.text-card {
+	background: #ffefdc;
+	border-radius: 20px;
+	box-shadow: 0 3px 20px rgba(170, 76, 122, 0.10);
+	padding: 32px 26px;
+	height: auto;
+	justify-content: space-between;
+}
+
+.review-image {
+	border-radius: 20px;
+	width: 100%;
+	min-height: 120px;
+	object-fit: cover;
+	box-shadow: 0 3px 20px rgba(80, 40, 56, 0.10);
+	margin: 0;
+}
+
+.review-stars {
+	color: #f7b300;
+	font-size: 24px;
+	margin-bottom: 15px;
+	font-family: "Montserrat", sans-serif;
+	letter-spacing: 2.8px;
+}
+
+.review-text {
+	color: #62455b;
+	font-size: 16px;
+	margin-bottom: 15px;
+	margin-top: 2px;
+	font-family: "Montserrat", sans-serif;
+	line-height: 1.5;
+}
+
+.reviewer-name {
+	color: #7b325b;
+	font-size: 17px;
+	font-family: "Montserrat", sans-serif;
+	font-weight: bold;
+}
+
+/* Video Reels Section */
+.video-reels-section {
+	background: #fffcec;
+	width: 100%;
+	position: relative;
+	padding: 8% 0;
+	min-height: 650px;
+	overflow: hidden;
+	max-width: 100%;
+}
+
+.reels-header {
+	text-align: center;
+	margin-bottom: 35px;
+}
+
+.reels-header h2 {
+	color: #ff1890;
+	font-family: "Montserrat", sans-serif;
+	font-size: 38px;
+	font-weight: 300;
+	letter-spacing: 2px;
+	margin: 0 0 12px 0;
+}
+
+.reels-header p {
+	color: #62455b;
+	font-size: 17px;
+	font-family: "Montserrat", sans-serif;
+	margin: 0;
+}
+
+.reels-display {
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+	margin: 35px auto 0 auto;
+	max-width: 1300px;
+	z-index: 1;
+}
+
+.reel-video-card {
+	background: none;
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: 0 4px 20px rgba(130, 58, 122, 0.12);
+	width: 300px;
+	height: 420px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.reel-video-card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 18px;
+	transition: transform 0.3s ease;
+}
+
+.reel-video-card:hover img {
+	transform: scale(1.05);
+}
+
+.reel-sticker {
+	position: absolute;
+	width: 380px;
+	z-index: 2;
+	pointer-events: none;
+	user-select: none;
+	opacity: 1;
+}
+
+.left-sticker {
+	top: 18%;
+	left: 25px;
+}
+
+.right-sticker {
+	top: 28%;
+	right: -180px;
+	z-index: -1;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+	.booking-content {
+		padding-left: 70px;
+	}
+
+	.booking-title {
+		font-size: 52px;
+	}
+
+	.dishes-display {
+		gap: 25px;
+		flex-wrap: wrap;
+	}
+
+	.dish-photo {
+		width: 200px;
+		height: 200px;
+	}
+
+	.reels-display {
+		gap: 20px;
+	}
+
+	.reel-video-card {
+		width: 240px;
+		height: 330px;
+	}
+}
+
+@media (max-width: 768px) {
+	.table-booking-section {
+		height: 650px;
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.booking-content {
+		padding-left: 35px;
+		padding-right: 35px;
+		text-align: center;
+		max-width: 100%;
+	}
+
+	.booking-title {
+		font-size: 40px;
+		margin-bottom: 25px;
+	}
+
+	.booking-description {
+		font-size: 15px;
+		margin-bottom: 35px;
+	}
+
+	.booking-description br {
+		display: none;
+	}
+
+	.video-play-button {
+		position: static;
+		transform: none;
+		margin-top: 35px;
+		width: 65px;
+		height: 65px;
+	}
+
+	.dishes-display {
+		flex-direction: column;
+		align-items: center;
+		gap: 30px;
+	}
+
+	.reviews-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 28px 20px;
+	}
+
+	.reels-display {
+		gap: 15px;
+		flex-wrap: wrap;
+	}
+
+	.reel-video-card {
+		width: 46vw;
+		max-width: 320px;
+		height: 250px;
+	}
+}
+
+@media (max-width: 480px) {
+	.table-booking-section {
+		height: 550px;
+	}
+
+	.booking-title {
+		font-size: 32px;
+	}
+
+	.booking-description {
+		font-size: 14px;
+	}
+
+	.reserve-table-btn {
+		padding: 14px 28px;
+		font-size: 13px;
+	}
+
+	.dishes-header h2 {
+		font-size: 28px;
+	}
+
+	.reviews-grid {
+		grid-template-columns: 1fr;
+		gap: 25px 0;
+	}
+
+	.reviews-header h2,
+	.reviews-header h3 {
+		font-size: 28px;
+	}
+
+	.reels-header h2 {
+		font-size: 26px;
+	}
+
+	.reels-display {
+		flex-direction: column;
+		align-items: center;
+		gap: 18px;
+		margin: 22px 4vw 0 4vw;
+	}
+
+	.reel-video-card {
+		width: 95vw;
+		height: 50vw;
+		max-width: 95vw;
+		min-height: 200px;
+	}
+
+	.reel-sticker {
+		width: 70px;
+	}
+}

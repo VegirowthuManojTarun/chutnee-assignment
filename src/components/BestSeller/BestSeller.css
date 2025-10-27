@@ -1,0 +1,263 @@
+.best-seller-wrapper {
+	background: linear-gradient(135deg, #2eb69f 0%, #3cc5ab 100%);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+.main-title {
+	font-family: "Arial", sans-serif;
+	font-size: 3.2em;
+	font-weight: 100;
+	letter-spacing: 3px;
+	color: #ffffff;
+	margin: 25px;
+	padding: 25px;
+	text-align: center;
+}
+
+.carousel-container {
+	position: relative;
+	width: 100%;
+	max-width: 1300px;
+	height: 220px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 90px 0;
+}
+
+.slides-track {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.slide-item {
+	position: absolute;
+	transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.left-slide {
+	left: 12%;
+	transform: scale(0.75);
+	opacity: 0.65;
+	z-index: 1;
+}
+
+.center-slide {
+	left: 50%;
+	transform: translateX(-50%) scale(1);
+	opacity: 1;
+	z-index: 3;
+}
+
+.right-slide {
+	right: 12%;
+	transform: scale(0.75);
+	opacity: 0.65;
+	z-index: 1;
+}
+
+.slide-background {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.background-element {
+	width: 420px;
+	height: 420px;
+	object-fit: contain;
+	filter: brightness(0.96);
+}
+
+.left-slide .background-element,
+.right-slide .background-element {
+	width: 430px;
+	height: 430px;
+}
+
+.slide-image {
+	position: relative;
+	z-index: 2;
+	width: 320px;
+	height: 320px;
+	object-fit: contain;
+	transition: all 0.5s ease;
+}
+
+.left-slide .slide-image,
+.right-slide .slide-image {
+	width: 220px;
+	height: 220px;
+}
+
+.navigation-btn {
+	position: absolute;
+	width: 55px;
+	height: 55px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.25);
+	border: none;
+	color: white;
+	font-size: 36px;
+	cursor: pointer;
+	z-index: 5;
+	transition: all 0.3s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	backdrop-filter: blur(12px);
+}
+
+.navigation-btn:hover {
+	background: rgba(255, 255, 255, 0.35);
+	transform: scale(1.1);
+}
+
+.prev-btn {
+	left: 45px;
+}
+
+.next-btn {
+	right: 45px;
+}
+
+.current-item-name {
+	font-family: "Arial", sans-serif;
+	font-size: 30px;
+	font-weight: 400;
+	letter-spacing: 5px;
+	color: #ffffff;
+	margin-bottom: 35px;
+	text-align: center;
+}
+
+.menu-view-btn {
+	background: white;
+	color: #2eb69f;
+	border: none;
+	margin-bottom: 25px;
+	padding: 16px 40px;
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: 2px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-family: "Arial", sans-serif;
+}
+
+.menu-view-btn:hover {
+	background: #ff6b9d;
+	color: white;
+	transform: translateY(-3px);
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.btn-arrow {
+	font-size: 20px;
+	transition: transform 0.3s ease;
+}
+
+.menu-view-btn:hover .btn-arrow {
+	transform: translateX(7px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.main-title {
+		font-size: 2.2rem;
+		letter-spacing: 3px;
+		margin-bottom: 45px;
+	}
+
+	.carousel-container {
+		height: 380px;
+		margin: 60px 0;
+	}
+
+	.background-element {
+		width: 320px;
+		height: 320px;
+	}
+
+	.left-slide .background-element,
+	.right-slide .background-element {
+		width: 220px;
+		height: 220px;
+	}
+
+	.slide-image {
+		width: 200px;
+		height: 200px;
+	}
+
+	.left-slide .slide-image,
+	.right-slide .slide-image {
+		width: 140px;
+		height: 140px;
+	}
+
+	.navigation-btn {
+		width: 45px;
+		height: 45px;
+		font-size: 28px;
+	}
+
+	.prev-btn {
+		left: 15px;
+	}
+
+	.next-btn {
+		right: 15px;
+	}
+
+	.current-item-name {
+		font-size: 22px;
+		letter-spacing: 3px;
+	}
+
+	.menu-view-btn {
+		padding: 14px 32px;
+		font-size: 13px;
+	}
+}
+
+@media (max-width: 480px) {
+	.main-title {
+		font-size: 1.8rem;
+		margin-bottom: 30px;
+	}
+
+	.carousel-container {
+		height: 280px;
+		margin: 40px 0;
+	}
+
+	.slide-image {
+		width: 150px;
+		height: 150px;
+	}
+
+	.current-item-name {
+		font-size: 18px;
+		letter-spacing: 2px;
+	}
+}

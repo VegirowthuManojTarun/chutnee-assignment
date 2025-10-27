@@ -1,0 +1,162 @@
+.contact-banner {
+	background-color: #009688;
+	color: white;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 25px;
+	font-size: 0.9rem;
+	border-bottom: 2px solid #f9a825;
+}
+
+.contact-details {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 25px;
+	font-weight: 500;
+}
+
+.contact-details span img {
+	width: 16px;
+	height: 16px;
+	margin-right: 8px;
+	vertical-align: middle;
+}
+
+.social-links {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.social-links img {
+	width: 22px;
+	height: 22px;
+	cursor: pointer;
+	transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.social-links img:hover {
+	transform: scale(1.15);
+	filter: brightness(1.2);
+}
+
+.main-navbar {
+	display: flex;
+	align-items: center;
+	background: #560130;
+	z-index: 20;
+	position: fixed;
+	top: 48px;
+	left: 0;
+	width: 100%;
+	padding: 22px 45px;
+	justify-content: space-between;
+	font-family: "Montserrat", sans-serif;
+	box-shadow: 0 3px 20px rgba(140, 76, 92, 0.08);
+}
+
+.brand-section {
+	display: flex;
+	align-items: center;
+}
+
+.brand-icon {
+	height: 52px;
+	width: auto;
+	margin-right: 12px;
+}
+
+.brand-text {
+	height: 50px;
+	width: auto;
+}
+
+.navigation-menu {
+	display: flex;
+	gap: 65px;
+}
+
+.nav-link {
+	text-decoration: none;
+	color: #7b325b;
+	font-size: 22px;
+	letter-spacing: 2px;
+	font-weight: 600;
+	transition: color 0.2s;
+}
+
+.nav-link:hover {
+	color: #0aafad;
+}
+
+.reservation-button {
+	background: #ff1890;
+	color: #fffcec;
+	font-size: 24px;
+	padding: 20px 38px;
+	border-radius: 3px;
+	font-weight: 600;
+	text-decoration: none;
+	margin-left: 32px;
+	display: flex;
+	align-items: center;
+	transition: background 0.2s;
+}
+
+.reservation-button:hover {
+	background: #cc1674;
+}
+
+.button-arrow {
+	margin-left: 17px;
+	font-size: 29px;
+	font-weight: bold;
+}
+
+.mobile-toggle {
+	display: none;
+	background: none;
+	border: none;
+	color: white;
+	font-size: 24px;
+	cursor: pointer;
+}
+
+@media (max-width: 768px) {
+	.contact-banner {
+		flex-direction: column;
+		text-align: center;
+		padding: 12px;
+	}
+
+	.contact-details {
+		justify-content: center;
+		gap: 12px;
+	}
+
+	.social-links {
+		margin-top: 8px;
+		gap: 18px;
+	}
+
+	.mobile-toggle {
+		display: block;
+	}
+
+	.navigation-menu {
+		display: none;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		width: 100%;
+		background: #560130;
+		flex-direction: column;
+		padding: 20px;
+	}
+
+	.menu-active {
+		display: flex;
+	}
+}
